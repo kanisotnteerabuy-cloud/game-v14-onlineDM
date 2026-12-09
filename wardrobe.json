@@ -1,0 +1,54 @@
+{
+  "starter-male": {
+    "name": "ช่างเมือง · ตัวเริ่มต้นชายใหม่",
+    "file": "mechanic",
+    "shirt": "outfit_top",
+    "height": 1.864,
+    "starter": "ชาย"
+  },
+  "starter-female": {
+    "name": "Girl 17 · ตัวเริ่มต้นหญิง",
+    "file": "girl",
+    "starter": "หญิง",
+    "shirt": "outfit_top",
+    "height": 1.762,
+    "lying": true
+  },
+  "teacher": {
+    "name": "ครู · Male Character 7",
+    "file": "teacher",
+    "shirt": "outfit_top",
+    "height": 1.857,
+    "lying": true
+  },
+  "scan": {
+    "name": "ชุดเดินเมือง · Reality Scan",
+    "file": "scan",
+    "shirt": "^shirt$",
+    "height": 1.883
+  },
+  "adam": {
+    "name": "Adam",
+    "file": "adam",
+    "shirt": "2397|778552",
+    "height": 3.378
+  },
+  "alice": {
+    "name": "Alice",
+    "file": "alice",
+    "shirt": "^Material_001$",
+    "height": 1.813
+  },
+  "margie": {
+    "name": "Margie",
+    "file": "margie",
+    "shirt": "printeddobby",
+    "height": 1.81
+  },
+  "mike-admin": {
+    "name": "Mike · โมเดลชายเดิมสำหรับแอดมิน",
+    "file": "boy",
+    "shirt": "^city_shirt",
+    "height": 1.656
+  }
+}
